@@ -1,0 +1,21 @@
+.field {
+  width: 100%;
+  min-height: 3.25rem;
+  padding-inline: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  background: var(--color-overlay-strong);
+  transition:
+    border-color var(--transition-base),
+    box-shadow var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.field::placeholder {
+  color: var(--color-text-soft);
+}
+
+.field:hover {
+  border-color: var(--color-border-strong);
+}

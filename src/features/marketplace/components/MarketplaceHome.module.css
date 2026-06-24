@@ -1,0 +1,56 @@
+.page {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.section {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.occasionHeader {
+  max-width: 32rem;
+}
+
+.occasionTitle {
+  margin-bottom: var(--space-2);
+}
+
+.occasionList {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(15rem, 1fr);
+  gap: var(--space-4);
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+  scrollbar-width: none;
+}
+
+.occasionList::-webkit-scrollbar {
+  display: none;
+}
+
+.ctaCard {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background:
+    radial-gradient(circle at top right, var(--color-backdrop-premium), transparent 32%),
+    linear-gradient(135deg, var(--color-surface-inverse), var(--color-premium));
+  color: var(--color-text-inverse);
+}
+
+.ctaTitle {
+  color: var(--color-text-inverse);
+}
+
+.ctaText {
+  max-width: 34rem;
+  color: var(--color-overlay-strong);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

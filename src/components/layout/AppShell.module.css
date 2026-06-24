@@ -1,0 +1,13 @@
+.shell {
+  min-height: 100svh;
+}
+
+.main {
+  padding-bottom: var(--app-main-padding-bottom);
+}
+
+@media (min-width: 960px) {
+  .main {
+    padding-bottom: var(--space-16);
+  }
+}

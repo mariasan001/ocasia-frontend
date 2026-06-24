@@ -1,0 +1,11 @@
+.section {
+  padding-block: var(--space-20);
+}
+
+.muted {
+  background: linear-gradient(
+    180deg,
+    var(--color-section-muted-start),
+    var(--color-section-muted-end)
+  );
+}

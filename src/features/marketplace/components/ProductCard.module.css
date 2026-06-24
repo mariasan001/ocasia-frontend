@@ -1,0 +1,53 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+
+.visual {
+  min-height: 11rem;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top left, var(--color-backdrop-success), transparent 36%),
+    linear-gradient(135deg, var(--color-surface-subtle), var(--color-overlay-strong));
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.vendor {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-soft);
+}
+
+.name {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.summary {
+  font-size: var(--font-size-sm);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.price {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-premium);
+}
+
+.time {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-soft);
+}

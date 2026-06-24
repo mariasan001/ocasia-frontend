@@ -1,0 +1,40 @@
+.card {
+  min-width: 15rem;
+  padding: var(--space-5);
+}
+
+.terracotta {
+  background: linear-gradient(
+    180deg,
+    var(--color-surface-brand),
+    var(--color-overlay-strong)
+  );
+}
+
+.olive {
+  background: linear-gradient(
+    180deg,
+    var(--color-backdrop-success),
+    var(--color-overlay-strong)
+  );
+}
+
+.plum {
+  background: linear-gradient(
+    180deg,
+    var(--color-premium-soft),
+    var(--color-overlay-strong)
+  );
+}
+
+.sand {
+  background: linear-gradient(
+    180deg,
+    var(--color-surface-muted),
+    var(--color-overlay-strong)
+  );
+}
+
+.title {
+  margin-bottom: var(--space-2);
+}

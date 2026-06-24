@@ -1,0 +1,27 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: fit-content;
+  min-height: 2rem;
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.02em;
+}
+
+.default {
+  color: var(--color-premium);
+  background: var(--color-premium-soft);
+}
+
+.accent {
+  color: var(--color-accent);
+  background: var(--color-backdrop-brand);
+}
+
+.success {
+  color: var(--color-success);
+  background: var(--color-backdrop-success);
+}

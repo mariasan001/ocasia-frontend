@@ -1,0 +1,22 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.frame {
+  position: relative;
+  width: 10rem;
+  height: 2.5rem;
+}
+
+.logo {
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .frame {
+    width: 8rem;
+    height: 2rem;
+  }
+}
